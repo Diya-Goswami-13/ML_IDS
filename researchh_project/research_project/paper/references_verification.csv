@@ -1,0 +1,15 @@
+ref,short,verification,details_asserted_in_manuscript,action
+1,Tavallaee et al. CISDA 2009,"verified by web search (publisher metadata, dblp, author PDF)",authors/title/venue/year/pp 1-6/DOI 10.1109/CISDA.2009.5356528,none
+2,Sharafaldin et al. ICISSP 2018,verified by web search (SciTePress),authors/title/venue/year/pp 108-116/DOI 10.5220/0006639801080116,none
+3,Engelen et al. SPW 2021,verified by web search (dblp/KU Leuven),authors/title/venue/year/pp 7-12/DOI 10.1109/SPW53761.2021.00009,none
+4,Arp et al. USENIX Security 2022,verified by web search (usenix.org/arXiv),authors/title/venue/year,pages not asserted
+5,Sommer & Paxson S&P 2010,"verified by web search (IEEE Xplore, dblp, ICSI PDF)",authors/title/venue/year/pp 305-316/DOI 10.1109/SP.2010.25,none
+6,Axelsson TISSEC 2000,verified by web search (dblp),authors/title/venue/vol 3 no 3 pp 186-205/DOI 10.1145/357830.357849,none
+7,Guo et al. ICML 2017,verified by web search (PMLR),authors/title/venue/PMLR 70:1321-1330,none
+8,Geifman & El-Yaniv NIPS 2017,"verified by web search (arXiv, NeurIPS)",authors/title/venue/year,no pages asserted
+9,Breiman 2001,"verified by web search (bibliographic records, author PDF)",title/venue/vol 45 no 1 pp 5-32/DOI 10.1023/A:1010933404324,none
+10,Pedregosa et al. JMLR 2011,verified by web search (jmlr.org),title/venue/vol 12 no 85 pp 2825-2830,none
+11,Dietterich 1998,verified by web search (Crossref/MIT Press),title/venue/vol 10 no 7 pp 1895-1923/DOI 10.1162/089976698300017197,none
+12,Holm 1979,verified by web search (JSTOR metadata),title/venue/vol 6 no 2 pp 65-70,none
+13,Kingma & Ba ICLR 2015,verified by web search (arXiv),title/venue/arXiv 1412.6980,none
+14,Viola & Jones CVPR 2001,verified by web search (paper PDFs; pages 511-518 from secondary citations),title/venue/year/DOI 10.1109/CVPR.2001.990517/pp 511-518,pages confirmed only via secondary sources

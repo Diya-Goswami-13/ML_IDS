@@ -1,0 +1,45 @@
+{
+  "mode": "standard",
+  "overlap": {
+    "train_rows": 125973,
+    "train_internal_duplicates": 16,
+    "test_rows": 22544,
+    "test_internal_duplicates": 57,
+    "test_rows_also_in_train": 664
+  },
+  "env": {
+    "python": "3.12.3",
+    "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+    "cpu_count": 1,
+    "sklearn": "1.9.1",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "max_rss_mb": 227.41796875
+  },
+  "sha256": {
+    "train": "1b86d2f957b33082081bba410fe129b475efebcc13c9014c3f447c8271aadf95",
+    "test": "fa46b0935342616aa83b7c2578db355b6a7aaabbc492248172c7a1e8b7ab8f84"
+  },
+  "train_rows_used": 125973,
+  "test_rows_used": 22544,
+  "unseen_attack_types_in_test": [
+    "apache2",
+    "httptunnel",
+    "mailbomb",
+    "mscan",
+    "named",
+    "processtable",
+    "ps",
+    "saint",
+    "sendmail",
+    "snmpgetattack",
+    "snmpguess",
+    "sqlattack",
+    "udpstorm",
+    "worm",
+    "xlock",
+    "xsnoop",
+    "xterm"
+  ]
+}

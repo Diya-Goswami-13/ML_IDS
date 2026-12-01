@@ -1,0 +1,19 @@
+split,model,accuracy,recall,fpr,f1,r_nn,unseen_recall
+iid_test,"Cascade[isotonic,valsel]",0.9903,0.9846,0.0047,0.9895,0.0158,
+iid_test,"Cascade[none,orig]",0.9066,0.8003,0.0008,0.8746,0.1147,
+iid_test,"Cascade[none,valsel]",0.9553,0.9047,0.0005,0.9489,0.0,
+iid_test,"Cascade[sigmoid,valsel]",0.9923,0.9897,0.0054,0.9917,0.0271,
+iid_test,RFcal[isotonic] (no NN),0.9934,0.9924,0.0058,0.9929,0.0,
+iid_test,RFcal[none] (no NN),0.9553,0.9047,0.0005,0.9489,0.0,
+iid_test,RFcal[sigmoid] (no NN),0.9845,0.9958,0.0253,0.9837,0.0,
+iid_test,mlp,0.9059,0.7998,0.0017,0.8739,,
+iid_test,rf,0.9553,0.9047,0.0005,0.9489,,
+test,"Cascade[isotonic,valsel]",0.8508,0.7915,0.0707,0.8575,0.0703,0.6954
+test,"Cascade[none,orig]",0.7587,0.5973,0.028,0.7381,0.1535,0.3703
+test,"Cascade[none,valsel]",0.7484,0.5775,0.0257,0.7232,0.0,0.3396
+test,"Cascade[sigmoid,valsel]",0.8651,0.8148,0.0683,0.8731,0.127,0.7436
+test,RFcal[isotonic] (no NN),0.8617,0.8235,0.0877,0.8714,0.0,0.7543
+test,RFcal[none] (no NN),0.7484,0.5775,0.0257,0.7232,0.0,0.3396
+test,RFcal[sigmoid] (no NN),0.9165,0.9403,0.115,0.9275,0.0,0.9048
+test,mlp,0.7761,0.6292,0.0297,0.7619,,0.4241
+test,rf,0.7484,0.5775,0.0257,0.7232,,0.3396

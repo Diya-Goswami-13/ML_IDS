@@ -1,0 +1,5 @@
+data/*.txt
+data/cicids2017/
+results/*/artifacts/
+__pycache__/
+.pytest_cache/

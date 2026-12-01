@@ -1,0 +1,154 @@
+{
+  "test": {
+    "H1": {
+      "Cascade[none,valsel]": {
+        "f1": 0.7623542899481919,
+        "f1_rf": 0.7597152437486967,
+        "f1_nn": 0.8144474716875729,
+        "supported": false
+      },
+      "Cascade[none,orig]": {
+        "f1": 0.8064828553611827,
+        "f1_rf": 0.7597152437486967,
+        "f1_nn": 0.8144474716875729,
+        "supported": false
+      },
+      "Cascade[sigmoid,valsel]": {
+        "f1": 0.7725107788481075,
+        "f1_rf": 0.7597152437486967,
+        "f1_nn": 0.8144474716875729,
+        "supported": false
+      },
+      "Cascade[isotonic,valsel]": {
+        "f1": 0.7773025170205523,
+        "f1_rf": 0.7597152437486967,
+        "f1_nn": 0.8144474716875729,
+        "supported": false
+      }
+    },
+    "H2": {
+      "Cascade[none,valsel]": {
+        "f1_delta_vs_always_nn": -0.052093181739381045,
+        "invocation_reduction": 1.0,
+        "supported": false
+      },
+      "Cascade[none,orig]": {
+        "f1_delta_vs_always_nn": -0.007964616326390228,
+        "invocation_reduction": 0.8831322450910812,
+        "supported": false
+      },
+      "Cascade[sigmoid,valsel]": {
+        "f1_delta_vs_always_nn": -0.04193669283946544,
+        "invocation_reduction": 1.0,
+        "supported": false
+      },
+      "Cascade[isotonic,valsel]": {
+        "f1_delta_vs_always_nn": -0.03714495466702061,
+        "invocation_reduction": 1.0,
+        "supported": false
+      }
+    }
+  },
+  "iid_test": {
+    "H1": {
+      "Cascade[none,valsel]": {
+        "f1": 0.9985492744197552,
+        "f1_rf": 0.9985634799484647,
+        "f1_nn": 0.9974118642665443,
+        "supported": false
+      },
+      "Cascade[none,orig]": {
+        "f1": 0.9980940273620597,
+        "f1_rf": 0.9985634799484647,
+        "f1_nn": 0.9974118642665443,
+        "supported": false
+      },
+      "Cascade[sigmoid,valsel]": {
+        "f1": 0.9986493950224195,
+        "f1_rf": 0.9985634799484647,
+        "f1_nn": 0.9974118642665443,
+        "supported": false
+      },
+      "Cascade[isotonic,valsel]": {
+        "f1": 0.9986634926678778,
+        "f1_rf": 0.9985634799484647,
+        "f1_nn": 0.9974118642665443,
+        "supported": true
+      }
+    },
+    "H2": {
+      "Cascade[none,valsel]": {
+        "f1_delta_vs_always_nn": 0.0011374101532108938,
+        "invocation_reduction": 1.0,
+        "supported": true
+      },
+      "Cascade[none,orig]": {
+        "f1_delta_vs_always_nn": 0.0006821630955153868,
+        "invocation_reduction": 0.9962558708738507,
+        "supported": true
+      },
+      "Cascade[sigmoid,valsel]": {
+        "f1_delta_vs_always_nn": 0.0012375307558751825,
+        "invocation_reduction": 1.0,
+        "supported": true
+      },
+      "Cascade[isotonic,valsel]": {
+        "f1_delta_vs_always_nn": 0.0012516284013335266,
+        "invocation_reduction": 1.0,
+        "supported": true
+      }
+    }
+  },
+  "H3": {
+    "test": {
+      "brier": {
+        "isotonic": 0.18636856374645552,
+        "none": 0.1632441266655064,
+        "sigmoid": 0.18088876303446147
+      },
+      "ece": {
+        "isotonic": 0.20047844696315406,
+        "none": 0.15966973823681674,
+        "sigmoid": 0.17379336952965085
+      },
+      "f1_vs_rnn_area": {
+        "isotonic": 0.8110407822597754,
+        "none": 0.8100098338532868,
+        "sigmoid": 0.8105897519982289
+      },
+      "supported": false
+    },
+    "iid_test": {
+      "brier": {
+        "isotonic": 0.0010589407349600333,
+        "none": 0.0012357901213899665,
+        "sigmoid": 0.0010180506234812668
+      },
+      "ece": {
+        "isotonic": 0.0005987793520755999,
+        "none": 0.0025897333130209667,
+        "sigmoid": 0.0006128413970720667
+      },
+      "f1_vs_rnn_area": {
+        "isotonic": 0.9975605150743599,
+        "none": 0.9974339558691966,
+        "sigmoid": 0.9974377981615156
+      },
+      "supported": true
+    }
+  },
+  "H4": {
+    "H1_verdicts_agree": false,
+    "H2_verdicts_agree": false
+  },
+  "H5": {
+    "best_standalone": "hgb",
+    "acc_iid": 0.9989018985248396,
+    "acc_shifted": 0.7955701443103856,
+    "gap": 0.20333175421445393,
+    "supported": true
+  },
+  "H6": {
+    "note": "see rank_agreement.csv; cascade/models Pareto-dominance check below"
+  }
+}

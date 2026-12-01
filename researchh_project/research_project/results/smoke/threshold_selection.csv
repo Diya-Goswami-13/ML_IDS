@@ -1,0 +1,5 @@
+seed,variant,model,calibrator,rule,tau,val_r_nn,feasible,real_equals_simulated
+0,corr,"Cascade[none,valsel]",none,valsel,0.5,0.0,True,True
+0,corr,"Cascade[none,orig]",none,orig,0.75,,True,True
+0,corr,"Cascade[sigmoid,valsel]",sigmoid,valsel,0.5,0.0,True,True
+0,corr,"Cascade[isotonic,valsel]",isotonic,valsel,0.5,0.0,True,

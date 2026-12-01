@@ -1,0 +1,8 @@
+seed,variant,model,fit_time_s,hyperparameters,n_features,n_iter
+0,corr,dummy,0.0004294210000068688,{},102,
+0,corr,lr,0.0694724949999852,"{""C"": 0.1}",102,[30]
+0,corr,nb,0.007095593999991934,{},102,
+0,corr,dt,0.020058046000002605,"{""max_depth"": 10}",102,
+0,corr,rf,0.08223097700002313,"{""min_samples_leaf"": 1}",102,
+0,corr,hgb,0.2002026140000055,"{""learning_rate"": 0.05}",102,30
+0,corr,mlp,0.5061121649999905,"{""alpha"": 0.0001}",102,15

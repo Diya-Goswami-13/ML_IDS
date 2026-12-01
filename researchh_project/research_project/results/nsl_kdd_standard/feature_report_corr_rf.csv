@@ -1,0 +1,122 @@
+feature,status,reason
+duration,kept,
+src_bytes,kept,
+dst_bytes,kept,
+hot,kept,
+logged_in,kept,
+num_compromised,kept,
+count,kept,
+srv_count,kept,
+serror_rate,kept,
+rerror_rate,kept,
+same_srv_rate,kept,
+diff_srv_rate,kept,
+srv_diff_host_rate,kept,
+dst_host_count,kept,
+dst_host_srv_count,kept,
+dst_host_same_srv_rate,kept,
+dst_host_diff_srv_rate,kept,
+dst_host_same_src_port_rate,kept,
+dst_host_srv_diff_host_rate,kept,
+dst_host_rerror_rate,kept,
+protocol_type_icmp,kept,
+protocol_type_tcp,kept,
+protocol_type_udp,kept,
+service_domain_u,kept,
+service_eco_i,kept,
+service_ecr_i,kept,
+service_ftp_data,kept,
+service_http,kept,
+service_private,kept,
+flag_SF,kept,
+num_outbound_cmds,removed,constant on training data
+is_host_login,removed,constant on training data
+srv_serror_rate,removed,|rho|=0.993 > 0.95 with serror_rate
+srv_rerror_rate,removed,|rho|=0.989 > 0.95 with rerror_rate
+dst_host_serror_rate,removed,|rho|=0.979 > 0.95 with serror_rate
+dst_host_srv_serror_rate,removed,|rho|=0.981 > 0.95 with serror_rate
+dst_host_srv_rerror_rate,removed,|rho|=0.964 > 0.95 with rerror_rate
+flag_S0,removed,|rho|=0.979 > 0.95 with serror_rate
+service_smtp,removed,rank 31 by RF importance (> top_k=30)
+wrong_fragment,removed,rank 32 by RF importance (> top_k=30)
+flag_REJ,removed,rank 33 by RF importance (> top_k=30)
+flag_RSTR,removed,rank 34 by RF importance (> top_k=30)
+service_urp_i,removed,rank 35 by RF importance (> top_k=30)
+service_other,removed,rank 36 by RF importance (> top_k=30)
+is_guest_login,removed,rank 37 by RF importance (> top_k=30)
+service_telnet,removed,rank 38 by RF importance (> top_k=30)
+service_ftp,removed,rank 39 by RF importance (> top_k=30)
+flag_S1,removed,rank 40 by RF importance (> top_k=30)
+flag_RSTO,removed,rank 41 by RF importance (> top_k=30)
+service_finger,removed,rank 42 by RF importance (> top_k=30)
+num_root,removed,rank 43 by RF importance (> top_k=30)
+service_IRC,removed,rank 44 by RF importance (> top_k=30)
+flag_SH,removed,rank 45 by RF importance (> top_k=30)
+service_vmnet,removed,rank 46 by RF importance (> top_k=30)
+service_uucp_path,removed,rank 47 by RF importance (> top_k=30)
+num_failed_logins,removed,rank 48 by RF importance (> top_k=30)
+service_auth,removed,rank 49 by RF importance (> top_k=30)
+num_file_creations,removed,rank 50 by RF importance (> top_k=30)
+service_uucp,removed,rank 51 by RF importance (> top_k=30)
+service_time,removed,rank 52 by RF importance (> top_k=30)
+root_shell,removed,rank 53 by RF importance (> top_k=30)
+service_X11,removed,rank 54 by RF importance (> top_k=30)
+service_iso_tsap,removed,rank 55 by RF importance (> top_k=30)
+flag_S2,removed,rank 56 by RF importance (> top_k=30)
+service_whois,removed,rank 57 by RF importance (> top_k=30)
+service_csnet_ns,removed,rank 58 by RF importance (> top_k=30)
+num_access_files,removed,rank 59 by RF importance (> top_k=30)
+service_imap4,removed,rank 60 by RF importance (> top_k=30)
+land,removed,rank 61 by RF importance (> top_k=30)
+service_ntp_u,removed,rank 62 by RF importance (> top_k=30)
+service_pop_3,removed,rank 63 by RF importance (> top_k=30)
+service_ssh,removed,rank 64 by RF importance (> top_k=30)
+num_shells,removed,rank 65 by RF importance (> top_k=30)
+service_gopher,removed,rank 66 by RF importance (> top_k=30)
+service_pm_dump,removed,rank 67 by RF importance (> top_k=30)
+su_attempted,removed,rank 68 by RF importance (> top_k=30)
+service_Z39_50,removed,rank 69 by RF importance (> top_k=30)
+service_nntp,removed,rank 70 by RF importance (> top_k=30)
+urgent,removed,rank 71 by RF importance (> top_k=30)
+service_courier,removed,rank 72 by RF importance (> top_k=30)
+service_klogin,removed,rank 73 by RF importance (> top_k=30)
+service_tftp_u,removed,rank 74 by RF importance (> top_k=30)
+service_pop_2,removed,rank 75 by RF importance (> top_k=30)
+flag_S3,removed,rank 76 by RF importance (> top_k=30)
+flag_OTH,removed,rank 77 by RF importance (> top_k=30)
+service_domain,removed,rank 78 by RF importance (> top_k=30)
+service_echo,removed,rank 79 by RF importance (> top_k=30)
+service_tim_i,removed,rank 80 by RF importance (> top_k=30)
+service_discard,removed,rank 81 by RF importance (> top_k=30)
+service_urh_i,removed,rank 82 by RF importance (> top_k=30)
+service_http_443,removed,rank 83 by RF importance (> top_k=30)
+service_rje,removed,rank 84 by RF importance (> top_k=30)
+service_ctf,removed,rank 85 by RF importance (> top_k=30)
+service_login,removed,rank 86 by RF importance (> top_k=30)
+service_link,removed,rank 87 by RF importance (> top_k=30)
+service_mtp,removed,rank 88 by RF importance (> top_k=30)
+flag_RSTOS0,removed,rank 89 by RF importance (> top_k=30)
+service_daytime,removed,rank 90 by RF importance (> top_k=30)
+service_red_i,removed,rank 91 by RF importance (> top_k=30)
+service_supdup,removed,rank 92 by RF importance (> top_k=30)
+service_nnsp,removed,rank 93 by RF importance (> top_k=30)
+service_name,removed,rank 94 by RF importance (> top_k=30)
+service_shell,removed,rank 95 by RF importance (> top_k=30)
+service_sunrpc,removed,rank 96 by RF importance (> top_k=30)
+service_netstat,removed,rank 97 by RF importance (> top_k=30)
+service_efs,removed,rank 98 by RF importance (> top_k=30)
+service_printer,removed,rank 99 by RF importance (> top_k=30)
+service_remote_job,removed,rank 100 by RF importance (> top_k=30)
+service_ldap,removed,rank 101 by RF importance (> top_k=30)
+service_sql_net,removed,rank 102 by RF importance (> top_k=30)
+service_bgp,removed,rank 103 by RF importance (> top_k=30)
+service_systat,removed,rank 104 by RF importance (> top_k=30)
+service_netbios_ns,removed,rank 105 by RF importance (> top_k=30)
+service_hostnames,removed,rank 106 by RF importance (> top_k=30)
+service_exec,removed,rank 107 by RF importance (> top_k=30)
+service_netbios_dgm,removed,rank 108 by RF importance (> top_k=30)
+service_netbios_ssn,removed,rank 109 by RF importance (> top_k=30)
+service_http_8001,removed,rank 110 by RF importance (> top_k=30)
+service_aol,removed,rank 111 by RF importance (> top_k=30)
+service_harvest,removed,rank 112 by RF importance (> top_k=30)
+service_kshell,removed,rank 113 by RF importance (> top_k=30)

@@ -1,0 +1,86 @@
+{
+ "R1": {
+  "sigmoid": {
+   "f1_ctl": [
+    0.9384,
+    0.9216,
+    0.9225
+   ],
+   "f1_rf": [
+    0.7157,
+    0.7319,
+    0.722
+   ],
+   "f1_nn": [
+    0.7534,
+    0.7617,
+    0.7704
+   ],
+   "consistent_gt_rf": true,
+   "consistent_gt_nn": true
+  },
+  "isotonic": {
+   "f1_ctl": [
+    0.861,
+    0.875,
+    0.8784
+   ],
+   "f1_rf": [
+    0.7157,
+    0.7319,
+    0.722
+   ],
+   "f1_nn": [
+    0.7534,
+    0.7617,
+    0.7704
+   ],
+   "consistent_gt_rf": true,
+   "consistent_gt_nn": true
+  },
+  "supported": true
+ },
+ "R2": {
+  "sigmoid": {
+   "mean_cascade_minus_control_f1": -0.05441048292611957,
+   "per_seed": [
+    -0.0736,
+    -0.049,
+    -0.0407
+   ]
+  },
+  "isotonic": {
+   "mean_cascade_minus_control_f1": -0.013963288146171463,
+   "per_seed": [
+    0.0,
+    0.0,
+    -0.0419
+   ]
+  },
+  "supported": true
+ },
+ "R3": {
+  "fpr_ctl": 0.11502419936154869,
+  "fpr_nn": 0.029725740569113996,
+  "fpr_gap": 0.0852984587924347,
+  "cost_ctl_pi0.5": 0.35596141005247217,
+  "cost_nn_pi0.5": 1.8688071285769798,
+  "cost_ctl_pi0.01": 0.11984294357536716,
+  "cost_nn_pi0.01": 0.06650736832927132,
+  "supported": true
+ },
+ "R4": {
+  "tau_sigmoid": [
+   0.83,
+   0.87,
+   0.841
+  ],
+  "n_gt_0.5": 3,
+  "supported": true
+ },
+ "held_out_types": {
+  "10": "ipsweep;smurf;warezclient",
+  "11": "guess_passwd;neptune;nmap",
+  "12": "guess_passwd;nmap;smurf"
+ }
+}

@@ -1,0 +1,3 @@
+split,kendall_wts_default_vs_f1,kendall_wts_default_vs_wts_security,kendall_wts_default_vs_cost_pi0.01_r10,kendall_wts_default_vs_cost_pi0.001_r100,top1_by_wts_default,top1_by_cost_pi0.001_r100,top1_by_f1
+iid_test,0.9999999999999998,0.9487179487179485,0.769230769230769,0.769230769230769,hgb,rf,hgb
+test,0.9999999999999998,0.9999999999999998,0.7435897435897434,0.7179487179487178,mlp,mlp,mlp

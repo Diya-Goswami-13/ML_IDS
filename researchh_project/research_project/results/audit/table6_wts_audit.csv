@@ -1,0 +1,29 @@
+model,config,alpha,beta,gamma,wts_reported,wts_recomputed,abs_diff
+RF-NN Cascade,Default,0.5,0.3,0.2,0.687,0.6825,0.0045
+RF-NN Cascade,High-Vol,0.4,0.4,0.2,0.673,0.5832,0.0898
+RF-NN Cascade,Security,0.3,0.2,0.5,0.664,0.7809,0.1169
+RF-NN Cascade,Balanced,0.5,0.2,0.3,0.632,0.7815,0.1495
+Neural Network,Default,0.5,0.3,0.2,0.673,0.6734,0.0004
+Neural Network,High-Vol,0.4,0.4,0.2,0.657,0.5746,0.0824
+Neural Network,Security,0.3,0.2,0.5,0.651,0.7719,0.1209
+Neural Network,Balanced,0.5,0.2,0.3,0.621,0.7721,0.1511
+Random Forest,Default,0.5,0.3,0.2,0.664,0.6634,0.0006
+Random Forest,High-Vol,0.4,0.4,0.2,0.648,0.5644,0.0836
+Random Forest,Security,0.3,0.2,0.5,0.645,0.7615,0.1165
+Random Forest,Balanced,0.5,0.2,0.3,0.614,0.7621,0.1481
+SVM,Default,0.5,0.3,0.2,0.632,0.6324,0.0004
+SVM,High-Vol,0.4,0.4,0.2,0.614,0.5344,0.0796
+SVM,Security,0.3,0.2,0.5,0.603,0.7295,0.1265
+SVM,Balanced,0.5,0.2,0.3,0.571,0.7301,0.1591
+KNN,Default,0.5,0.3,0.2,0.601,0.6123,0.0113
+KNN,High-Vol,0.4,0.4,0.2,0.582,0.5146,0.0674
+KNN,Security,0.3,0.2,0.5,0.57,0.7091,0.1391
+KNN,Balanced,0.5,0.2,0.3,0.539,0.7097,0.1707
+Decision Tree,Default,0.5,0.3,0.2,0.581,0.6025,0.0215
+Decision Tree,High-Vol,0.4,0.4,0.2,0.564,0.5042,0.0598
+Decision Tree,Security,0.3,0.2,0.5,0.551,0.6999,0.1489
+Decision Tree,Balanced,0.5,0.2,0.3,0.521,0.7005,0.1795
+Naive Bayes,Default,0.5,0.3,0.2,0.543,0.5651,0.0221
+Naive Bayes,High-Vol,0.4,0.4,0.2,0.524,0.4682,0.0558
+Naive Bayes,Security,0.3,0.2,0.5,0.51,0.6602,0.1502
+Naive Bayes,Balanced,0.5,0.2,0.3,0.48,0.6614,0.1814

@@ -1,0 +1,18 @@
+# Standard reproducible configuration (full NSL-KDD, single CPU core, ~3 GB RAM).
+mode: standard
+data: {train: data/KDDTrain+.txt, test: data/KDDTest+.txt}
+seeds: [0, 1, 2]
+subsample: {train_frac: 1.0, test_frac: 1.0}
+iid_frac: 0.2
+val_frac: 0.25
+main_variant: corr
+ablation_variants: [full, corr_rf]
+ablation_seeds: [0]
+models: [dummy, lr, nb, dt, rf, et, hgb, mlp, svm, knn]
+heavy_models: [svm, knn]
+heavy_seeds: [0]
+tune: true
+model_cfg: {n_trees: 200, mlp_max_iter: 60, hgb_iter: 200, svm_n_max: 15000}
+cascade: {tau_fixed: 0.75, delta_recall: 0.005, delta_fpr: 0.005, calibrators: [none, sigmoid, isotonic]}
+bootstrap: 1000
+efficiency: {seed: 0, single_n: 300, repeats: 5}

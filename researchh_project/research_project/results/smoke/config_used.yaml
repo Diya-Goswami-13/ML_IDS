@@ -1,0 +1,18 @@
+# Smoke test: tiny subsample, pipeline plumbing only. NEVER report these numbers as benchmark results.
+mode: smoke
+data: {train: data/KDDTrain+.txt, test: data/KDDTest+.txt}
+seeds: [0]
+subsample: {train_frac: 0.08, test_frac: 0.25}
+iid_frac: 0.2
+val_frac: 0.25
+main_variant: corr
+ablation_variants: []
+ablation_seeds: []
+models: [dummy, lr, nb, dt, rf, hgb, mlp]
+heavy_models: [svm, knn]
+heavy_seeds: [0]
+tune: false
+model_cfg: {n_trees: 30, mlp_max_iter: 15, hgb_iter: 30, svm_n_max: 2000}
+cascade: {tau_fixed: 0.75, delta_recall: 0.005, delta_fpr: 0.005, calibrators: [none, sigmoid, isotonic]}
+bootstrap: 100
+efficiency: {seed: 0, single_n: 50, repeats: 2}
